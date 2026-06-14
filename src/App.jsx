@@ -1,13 +1,8 @@
-import Header from "./components/Header";
-import Card from "./components/Card";
-import Todocontainer from "./components/Todocontainer"
 import Login from "./pages/Login";
-import Signup from "./pages/Signup";  
+import Signup from "./pages/Signup";
 import Landing from "./pages/Landing";
 import { useState } from "react";
-import ReactDOM from 'react-dom/client';
-import React from 'react';
-import { BrowserRouter, Link, Route, Routes } from "react-router-dom";
+import { BrowserRouter, Route, Routes } from "react-router-dom";
 
 function App() {
 

@@ -8,7 +8,6 @@ function Login(props)
         const [eun,seteun] = useState("")
         const [ep,setep] = useState("")
         const [ruser,setRuser] = useState(true)
-        const userfound = false
         const users = props.users
 
 function checkUser() {
