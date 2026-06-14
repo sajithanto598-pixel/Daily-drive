@@ -1,0 +1,12 @@
+function Card(props) {
+    return (
+        <>
+
+            <div style={{ backgroundColor: props.bg }} className="px-10 py-5 border rounded-md text-center flex-grow">
+                <h1 className="font-meduim text-2xl">{props.title}</h1>
+                <p>{props.sub}</p>
+            </div>
+        </>
+    )
+}
+export default Card;
